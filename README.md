@@ -96,3 +96,13 @@ command = ["/usr/local/bin/mackerel-plugin-pdns", "--prefix", "powerdns"]
 ## License
 
 MIT
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify mackerel-plugin-pdns_linux_amd64.zip --repo monitoring-forge/mackerel-plugin-pdns
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
