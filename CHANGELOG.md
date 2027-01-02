@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.1.5](https://github.com/monitoring-forge/mackerel-plugin-pdns/compare/v0.1.4...v0.1.5) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-pdns/pull/44
+
 ## [v0.1.4](https://github.com/monitoring-forge/mackerel-plugin-pdns/compare/v0.1.3...v0.1.4) - 2026-12-29
 
 - ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-pdns/pull/34
